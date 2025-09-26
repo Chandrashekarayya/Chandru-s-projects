@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows, and more</h1>
+            <p>Starts at ₹149. Cancel at any time.</p>
+
+            <!-- Welcome Message (Hidden Initially) -->
+            <h2 id="welcome-message" class="hidden">Welcome to Netflix, <span id="user-name"></span>!</h2>
+
+            <!-- Get Started Section -->
+            <div id="get-started-section">
+                <input type="email" placeholder="Email address">
+                <button>Get Started ></button>
+            </div>
+        </div>
+
+        <!-- Sign-In Button (Top Right) -->
+        <div class="signin-container">
+            <a href="signin.html"><button id="signin-btn">Sign In</button></a>
+        </div>
+
+        <!-- Profile Section (Hidden Initially) -->
+        <div id="profile-section" class="profile-section">
+            <div class="profile-dropdown">
+                <img src="profile-icon.png" alt="Profile" class="profile-icon">
+                <div class="dropdown-content">
+                    <p id="username-display"></p>
+                    <button id="logout-btn">Sign Out</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <!-- Movie Sections -->
+    <section class="movies">
+        <h2>Trending Now</h2>
+        <div class="movie-container">
+            <div class="movie">
+                <span class="movie-number">1</span>
+                <img src="movie1.jpg" alt="Movie 1">
+            </div>
+            <div class="movie">
+                <span class="movie-number">2</span>
+                <img src="movie2.jpg" alt="Movie 2">
+            </div>
+            <div class="movie">
+                <span class="movie-number">3</span>
+                <img src="movie3.jpg" alt="Movie 3">
+            </div>
+            <div class="movie">
+                <span class="movie-number">4</span>
+                <img src="movie4.jpg" alt="Movie 4">
+            </div>
+            <div class="movie">
+                <span class="movie-number">5</span>
+                <img src="movie5.jpg" alt="Movie 5">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Netflix Clone | Designed by You</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
